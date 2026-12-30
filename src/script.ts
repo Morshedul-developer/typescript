@@ -10,3 +10,9 @@ const addTwo = (a: number, b: number) => {
 }
 
 console.log(addTwo(30,3));
+
+const arr: number[] = [1,2,3,4,5];
+const numArr: Array<number> = [1,2,3,4,5];
+
+const myTuple: [string, number] = ["Hello", 22];
+const myTuple2: readonly [string, number] = ["Hello", 22];
