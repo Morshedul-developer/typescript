@@ -1,19 +1,12 @@
-let country = "Bangladesh";
+let myString: string = "Hello World";
+// myString = 4;
+let myNumber: number = 22;
+let myBoolean: boolean = true;
+let mySymbol: symbol = Symbol();
+let myBigInt: bigint = 9007199254740991n;
 
-country = "24";
+const addTwo = (a: number, b: number) => {
+    return a+b;
+}
 
-console.log(country);
-
-const fruits = [24, ""];
-
-fruits.push("Hello");
-
-console.log(fruits);
-
-const person = {
-  name: "Rakib",
-  age: 24,
-  isMarried: false,
-};
-
-// person.test = 14;
+console.log(addTwo(30,3));
