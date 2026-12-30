@@ -50,3 +50,34 @@ const logUserAction = (...args: [name: string, userId: number, isAdmin: boolean]
 }
 
 logUserAction("John Doe", 123, true);
+
+
+// Objects, interfaces and types
+
+const user: {name: string, age: number} = {
+    name: "John Doe",
+    age: 30
+};
+
+type User = {
+    name: string;
+    age: number;
+    isAdmin?: boolean;
+    action: ()=> void;
+}
+
+interface IUser {
+    name: string;
+    age: number;
+    isAdmin?: boolean;
+    action: ()=> void;
+}
+
+const user2: User = {
+    name: "Jane Doe",
+    age: 25,
+    action: () => {
+        console.log("User action performed");
+    },
+    isAdmin: true
+};
